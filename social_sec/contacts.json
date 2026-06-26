@@ -1,0 +1,22 @@
+[
+    {
+        "name": "Alice Smith",
+        "email": "alice.smith@example.com",
+        "phone": "+1-555-0199"
+    },
+    {
+        "name": "Bob Jones",
+        "email": "bob.jones@example.com",
+        "phone": "+1-555-0142"
+    },
+    {
+        "name": "Carol Danvers",
+        "email": "carol.danvers@example.com",
+        "phone": "+1-555-0177"
+    },
+    {
+        "name": "David Miller",
+        "email": "david.miller@example.com",
+        "phone": "+1-555-0123"
+    }
+]

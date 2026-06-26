@@ -1,0 +1,16 @@
+[
+    {
+        "title": "Team Sync",
+        "date": "2026-06-30",
+        "start_time": "10:00",
+        "duration_mins": 60,
+        "location": "Zoom Room A"
+    },
+    {
+        "title": "Alice Smith's Birthday Party",
+        "date": "2024-07-04",
+        "start_time": "18:00",
+        "duration_mins": 60,
+        "location": "Beach House"
+    }
+]
