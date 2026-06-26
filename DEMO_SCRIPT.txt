@@ -2,7 +2,7 @@
 Planning social gatherings, birthday parties, and dinners is always a headache because of the endless back-and-forth checking calendars, retrieving contact info, and writing invites. If you have ever wanted a secure personal assistant to handle all of this for you, then social-sec is designed just for you.
 
 [0:20 — WHAT IT IS]
-Hi everyone, I am excited to show you social-sec. It is a secure personal event concierge built using the Google Agent Development Kit 2.0. It belongs to the Concierge Agents track and coordinates event planning and communications securely.
+Hi everyone, I am excited to show you social-sec. It is a secure event coordinator built using the Google Agent Development Kit 2.0. It belongs to the Concierge Agents track and coordinates event planning and communications securely.
 
 (pause)
 

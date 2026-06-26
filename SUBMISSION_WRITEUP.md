@@ -1,7 +1,7 @@
 # social-sec — Submission Writeup
 
 ## Problem Statement
-Coordinating social gatherings, dinners, or birthday celebrations is a tedious and manual chore. It requires cross-referencing contact availability, checking calendars, formatting details, and writing individual invitations. While standard chat assistants can write messages, they lack connection to local systems (contacts/calendars) and do not follow structured workflows. `social-sec` solves this by acting as a personal concierge that securely accesses contact books, schedules events on the user's calendar, drafts custom invitations, and pauses for user confirmation before final execution.
+Coordinating social gatherings, dinners, or birthday celebrations is a tedious and manual chore. It requires cross-referencing contact availability, checking calendars, formatting details, and writing individual invitations. While standard chat assistants can write messages, they lack connection to local systems (contacts/calendars) and do not follow structured workflows. `social-sec` solves this by acting as a secure event coordinator that securely accesses contact books, schedules events on the user's calendar, drafts custom invitations, and pauses for user confirmation before final execution.
 
 ---
 
@@ -84,4 +84,4 @@ In `approval_node`, if a draft invitation is produced, the workflow yields a `Re
 
 ## Impact / Value Statement
 
-`social-sec` demonstrates how concierge workflows can be fully automated while remaining completely secure and compliant. By connecting multi-agent systems with local context (MCP) and enforcing strict gateways (Security Checkpoints, HITL Approvals), it sets a blueprint for secure personal automation that respects user privacy and system integrity.
+`social-sec` demonstrates how secure event coordination workflows can be fully automated while remaining completely secure and compliant. By connecting multi-agent systems with local context (MCP) and enforcing strict gateways (Security Checkpoints, HITL Approvals), it sets a blueprint for secure personal automation that respects user privacy and system integrity.

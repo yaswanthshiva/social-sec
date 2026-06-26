@@ -77,7 +77,7 @@ drafter_tool = AgentTool(agent=drafter_agent)
 orchestrator_agent = LlmAgent(
     name="orchestrator_agent",
     model=Gemini(model=config.model),
-    instruction="""You are the Orchestrator Agent for the social-sec event concierge.
+    instruction="""You are the Orchestrator Agent for the social-sec secure event coordinator.
 Your role is to guide the user in setting up and planning events.
 You have access to the MCP tools to list contacts or check calendar events.
 1. Use the planner_agent tool to refine the event details from the user prompt.
@@ -245,7 +245,7 @@ async def final_output(ctx: Context, node_input: str) -> str:
     """Format and deliver the final output."""
     approved_status = "Approved" if ctx.state.get("approved") else "Pending / Concluded"
     summary = (
-        f"--- Social Concierge Summary ---\n"
+        f"--- Secure Event Coordinator Summary ---\n"
         f"Status: {approved_status}\n"
         f"Result details:\n{node_input}\n"
         f"--------------------------------"

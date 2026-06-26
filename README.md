@@ -1,4 +1,4 @@
-# social-sec — Personal Event Concierge
+# social-sec — Secure Event Coordinator
 
 A secure personal event and communication coordinator agent built using the Google Agent Development Kit (ADK) 2.0. It helps users manage events, find contacts, schedule calendar items, and draft invitations with a Human-in-the-Loop approval step.
 
@@ -145,7 +145,7 @@ Spoken narration script for demo presentations is available at [DEMO_SCRIPT.txt]
    git add .
    git commit -m "Initial commit: social-sec ADK agent"
    git branch -M main
-   git remote add origin https://github.com/<your-username>/social-sec.git
+   git remote add origin https://github.com/yaswanthshiva/social-sec.git
    git push -u origin main
    ```
 
