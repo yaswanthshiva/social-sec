@@ -21,9 +21,9 @@ from google.adk.artifacts import GcsArtifactService, InMemoryArtifactService
 from google.cloud import logging as google_cloud_logging
 from vertexai.agent_engines.templates.adk import AdkApp
 
-from social_sec.agent import app as adk_app
-from social_sec.app_utils.telemetry import setup_telemetry
-from social_sec.app_utils.typing import Feedback
+from event_coordinator_ai_agent.agent import app as adk_app
+from event_coordinator_ai_agent.app_utils.telemetry import setup_telemetry
+from event_coordinator_ai_agent.app_utils.typing import Feedback
 
 # Load environment variables from .env file at runtime
 load_dotenv()

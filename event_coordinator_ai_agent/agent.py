@@ -14,16 +14,16 @@ from mcp import StdioServerParameters
 from google.adk.workflow import Workflow, START, node
 from google.adk.events import RequestInput
 
-from social_sec.config import config
+from event_coordinator_ai_agent.config import config
 
 # Configure logging
 logging.basicConfig(level=logging.INFO)
-logger = logging.getLogger("social_sec")
+logger = logging.getLogger("event_coordinator_ai_agent")
 
 # ---------------------------------------------------------------------------
 # 1. State Definition (Pydantic Schema)
 # ---------------------------------------------------------------------------
-class SocialSecState(BaseModel):
+class EventCoordinatorAiAgentState(BaseModel):
     user_input: str = ""
     event_details: Dict[str, Any] = Field(default_factory=dict)
     draft_invitations: List[str] = Field(default_factory=list)
@@ -38,7 +38,7 @@ mcp_toolset = McpToolset(
     connection_params=StdioConnectionParams(
         server_params=StdioServerParameters(
             command=sys.executable,
-            args=["-m", "social_sec.mcp_server"],
+            args=["-m", "event_coordinator_ai_agent.mcp_server"],
         )
     )
 )
@@ -77,7 +77,7 @@ drafter_tool = AgentTool(agent=drafter_agent)
 orchestrator_agent = LlmAgent(
     name="orchestrator_agent",
     model=Gemini(model=config.model),
-    instruction="""You are the Orchestrator Agent for the social-sec secure event coordinator.
+    instruction="""You are the Orchestrator Agent for the event-coordinator-ai-agent secure event coordinator.
 Your role is to guide the user in setting up and planning events.
 You have access to the MCP tools to list contacts or check calendar events.
 1. Use the planner_agent tool to refine the event details from the user prompt.
@@ -266,10 +266,10 @@ workflow_edges = [
 
 import pathlib
 
-class SocialSecWorkflow(Workflow):
+class EventCoordinatorAiAgentWorkflow(Workflow):
     @property
     def _adk_origin_app_name(self) -> str:
-        return "social_sec"
+        return "event_coordinator_ai_agent"
 
     @_adk_origin_app_name.setter
     def _adk_origin_app_name(self, value: str) -> None:
@@ -283,10 +283,10 @@ class SocialSecWorkflow(Workflow):
     def _adk_origin_path(self, value: Any) -> None:
         pass
 
-class SocialSecApp(App):
+class EventCoordinatorAiAgentApp(App):
     @property
     def _adk_origin_app_name(self) -> str:
-        return "social_sec"
+        return "event_coordinator_ai_agent"
 
     @_adk_origin_app_name.setter
     def _adk_origin_app_name(self, value: str) -> None:
@@ -300,16 +300,16 @@ class SocialSecApp(App):
     def _adk_origin_path(self, value: Any) -> None:
         pass
 
-app_workflow = SocialSecWorkflow(
-    name="social_sec_workflow",
+app_workflow = EventCoordinatorAiAgentWorkflow(
+    name="event_coordinator_ai_agent_workflow",
     edges=workflow_edges,
-    state_schema=SocialSecState,
+    state_schema=EventCoordinatorAiAgentState,
 )
 
 # Root App export
-app = SocialSecApp(
+app = EventCoordinatorAiAgentApp(
     root_agent=app_workflow,
-    name="social_sec",
+    name="event_coordinator_ai_agent",
 )
 
 root_agent = app_workflow

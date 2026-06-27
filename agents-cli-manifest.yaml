@@ -1,6 +1,6 @@
-name: "social_sec"
+name: "event_coordinator_ai_agent"
 acli_version: "0.5.1"
-agent_directory: "social_sec"
+agent_directory: "event_coordinator_ai_agent"
 region: "us-east1"
 base_template: "adk"
 generated_at: "2026-06-26T08:08:45.749122+00:00"

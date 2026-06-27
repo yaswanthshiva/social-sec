@@ -1,4 +1,4 @@
-# social-sec — Secure Event Coordinator
+# event-coordinator-ai-agent — Secure Event Coordinator
 
 A secure personal event and communication coordinator agent built using the Google Agent Development Kit (ADK) 2.0. It helps users manage events, find contacts, schedule calendar items, and draft invitations with a Human-in-the-Loop approval step.
 
@@ -17,7 +17,7 @@ A secure personal event and communication coordinator agent built using the Goog
 ```bash
 # Clone the repository
 git clone <repo-url>
-cd social-sec
+cd event-coordinator-ai-agent
 
 # Configure credentials
 cp .env.example .env   # Add your GOOGLE_API_KEY to the .env file
@@ -46,7 +46,7 @@ graph TD
     end
     
     subgraph MCP Server
-        PA -- "Stdio Transport" --> MCP[SocialSecMCP Server]
+        PA -- "Stdio Transport" --> MCP[EventCoordinatorAiAgentMCP Server]
         OA -- "Stdio Transport" --> MCP
         MCP -- "Tools" --> L_CONT[list_contacts]
         MCP -- "Tools" --> L_CAL[list_calendar_events]
@@ -134,18 +134,18 @@ Spoken narration script for demo presentations is available at [DEMO_SCRIPT.txt]
 ## Push to GitHub
 
 1. Create a new repo at https://github.com/new
-   - Name: `social-sec`
+   - Name: `event-coordinator-ai-agent`
    - Visibility: Public or Private
    - Do NOT initialize with README (you already have one)
 
 2. In your terminal, navigate into your project folder:
    ```bash
-   cd social-sec
+   cd event-coordinator-ai-agent
    git init
    git add .
-   git commit -m "Initial commit: social-sec ADK agent"
+   git commit -m "Initial commit: event-coordinator-ai-agent ADK agent"
    git branch -M main
-   git remote add origin https://github.com/yaswanthshiva/social-sec.git
+   git remote add origin https://github.com/yaswanthshiva/event-coordinator-ai-agent.git
    git push -u origin main
    ```
 

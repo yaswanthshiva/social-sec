@@ -17,7 +17,7 @@ import logging
 import pytest
 from google.adk.events.event import Event
 
-from social_sec.agent_runtime_app import AgentEngineApp
+from event_coordinator_ai_agent.agent_runtime_app import AgentEngineApp
 
 
 @pytest.fixture
@@ -26,7 +26,7 @@ def agent_app(monkeypatch: pytest.MonkeyPatch) -> AgentEngineApp:
     # Set integration test flag to mock external services
     monkeypatch.setenv("INTEGRATION_TEST", "TRUE")
 
-    from social_sec.agent_runtime_app import agent_runtime
+    from event_coordinator_ai_agent.agent_runtime_app import agent_runtime
 
     agent_runtime.set_up()
     return agent_runtime

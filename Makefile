@@ -4,13 +4,13 @@ install:
 	uv sync
 
 playground:
-	uv run adk web social_sec --host 127.0.0.1 --port 18081 --reload_agents
+	uv run adk web event_coordinator_ai_agent --host 127.0.0.1 --port 18081 --reload_agents
 
 run:
-	uv run adk api_server social_sec --host 127.0.0.1 --port 8080
+	uv run adk api_server event_coordinator_ai_agent --host 127.0.0.1 --port 8080
 
 test:
 	uv run pytest tests
 
 clean:
-	rm -rf .venv .adk *.db __pycache__ social_sec/__pycache__
+	rm -rf .venv .adk *.db __pycache__ event_coordinator_ai_agent/__pycache__

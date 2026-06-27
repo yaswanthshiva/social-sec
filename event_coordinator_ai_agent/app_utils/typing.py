@@ -29,6 +29,6 @@ class Feedback(BaseModel):
     score: int | float
     text: str | None = ""
     log_type: Literal["feedback"] = "feedback"
-    service_name: Literal["social-sec"] = "social-sec"
+    service_name: Literal["event-coordinator-ai-agent"] = "event-coordinator-ai-agent"
     user_id: str = Field(default_factory=lambda: str(uuid.uuid4()))
     session_id: str = Field(default_factory=lambda: str(uuid.uuid4()))

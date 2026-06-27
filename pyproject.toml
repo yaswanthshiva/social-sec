@@ -1,5 +1,5 @@
 [project]
-name = "social-sec"
+name = "event-coordinator-ai-agent"
 version = "0.1.0"
 description = ""
 authors = [
@@ -58,7 +58,7 @@ select = [
 ignore = ["E501", "C901", "B006"] # ignore line too long, too complex
 
 [tool.ruff.lint.isort]
-known-first-party = ["social_sec", "frontend"]
+known-first-party = ["event_coordinator_ai_agent", "frontend"]
 
 [tool.ty]
 # ty is Astral's Rust-based type checker (same team as ruff/uv)
@@ -98,6 +98,6 @@ pythonpath = "."
 asyncio_default_fixture_loop_scope = "function"
 
 [tool.hatch.build.targets.wheel]
-packages = ["social_sec","frontend"]
+packages = ["event_coordinator_ai_agent","frontend"]
 
 

@@ -34,7 +34,7 @@ if not os.path.exists(CALENDAR_FILE):
         json.dump(initial_events, f, indent=4)
 
 # Initialize FastMCP Server
-mcp = FastMCP("SocialSecMCP")
+mcp = FastMCP("EventCoordinatorAiAgentMCP")
 
 @mcp.tool()
 def list_contacts() -> str:

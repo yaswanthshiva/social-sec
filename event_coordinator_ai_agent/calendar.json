@@ -12,5 +12,12 @@
         "start_time": "18:00",
         "duration_mins": 60,
         "location": "Beach House"
+    },
+    {
+        "title": "Alice Smith's Birthday Party",
+        "date": "2026-07-04",
+        "start_time": "18:00",
+        "duration_mins": 60,
+        "location": "Beach House"
     }
 ]

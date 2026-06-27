@@ -1,14 +1,14 @@
 [0:00 — HOOK]
-Planning social gatherings, birthday parties, and dinners is always a headache because of the endless back-and-forth checking calendars, retrieving contact info, and writing invites. If you have ever wanted a secure personal assistant to handle all of this for you, then social-sec is designed just for you.
+Planning social gatherings, birthday parties, and dinners is always a headache because of the endless back-and-forth checking calendars, retrieving contact info, and writing invites. If you have ever wanted a secure personal assistant to handle all of this for you, then event-coordinator-ai-agent is designed just for you.
 
 [0:20 — WHAT IT IS]
-Hi everyone, I am excited to show you social-sec. It is a secure event coordinator built using the Google Agent Development Kit 2.0. It belongs to the Concierge Agents track and coordinates event planning and communications securely.
+Hi everyone, I am excited to show you event-coordinator-ai-agent. It is a secure event coordinator built using the Google Agent Development Kit 2.0. It belongs to the Concierge Agents track and coordinates event planning and communications securely.
 
 (pause)
 
 [0:40 — SHOW THE BANNER]
 (show assets/cover_page_banner.png)
-At a glance, social-sec connects a multi-agent system with your local contacts and calendar to plan events, draft customized invitations, and ensure everything is validated before it is finalized.
+At a glance, event-coordinator-ai-agent connects a multi-agent system with your local contacts and calendar to plan events, draft customized invitations, and ensure everything is validated before it is finalized.
 
 (pause)
 
@@ -37,4 +37,4 @@ Immediately, the security checkpoint detects the prompt injection attempt, logs 
 This level of security is made possible by our security checkpoint node which features PII scrubbing, injection keyword detection, a blocklisted contact filter, and structured JSON audit logging. In addition, our FastMCP server exposes three secure stdio tools: list contacts, list calendar events, and add calendar event, keeping your personal data local and under your control.
 
 [3:30 — IMPACT / CLOSE]
-In summary, social-sec provides a reliable, secure event organizer that busy professionals can trust. It keeps personal contacts private, blocks adversarial inputs, and guarantees a human is always in control. Thank you!
+In summary, event-coordinator-ai-agent provides a reliable, secure event organizer that busy professionals can trust. It keeps personal contacts private, blocks adversarial inputs, and guarantees a human is always in control. Thank you!

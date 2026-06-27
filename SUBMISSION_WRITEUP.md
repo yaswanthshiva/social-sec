@@ -1,7 +1,7 @@
-# social-sec — Submission Writeup
+# event-coordinator-ai-agent — Submission Writeup
 
 ## Problem Statement
-Coordinating social gatherings, dinners, or birthday celebrations is a tedious and manual chore. It requires cross-referencing contact availability, checking calendars, formatting details, and writing individual invitations. While standard chat assistants can write messages, they lack connection to local systems (contacts/calendars) and do not follow structured workflows. `social-sec` solves this by acting as a secure event coordinator that securely accesses contact books, schedules events on the user's calendar, drafts custom invitations, and pauses for user confirmation before final execution.
+Coordinating social gatherings, dinners, or birthday celebrations is a tedious and manual chore. It requires cross-referencing contact availability, checking calendars, formatting details, and writing individual invitations. While standard chat assistants can write messages, they lack connection to local systems (contacts/calendars) and do not follow structured workflows. `event-coordinator-ai-agent` solves this by acting as a secure event coordinator that securely accesses contact books, schedules events on the user's calendar, drafts custom invitations, and pauses for user confirmation before final execution.
 
 ---
 
@@ -20,7 +20,7 @@ graph TD
     end
     
     subgraph MCP Server
-        PA -- "Stdio Transport" --> MCP[SocialSecMCP Server]
+        PA -- "Stdio Transport" --> MCP[EventCoordinatorAiAgentMCP Server]
         OA -- "Stdio Transport" --> MCP
         MCP -- "Tools" --> L_CONT[list_contacts]
         MCP -- "Tools" --> L_CAL[list_calendar_events]
@@ -37,15 +37,15 @@ graph TD
 
 ## Concepts Used
 
-1. **ADK Workflow Graph API**: Implemented in [agent.py](file:///c:/Users/YASWANTH/Documents/adk-workspace/social-sec/app/agent.py#L112-L177) to define the execution path.
+1. **ADK Workflow Graph API**: Implemented in [agent.py](file:///c:/Users/YASWANTH/Documents/adk-workspace/event_coordinator_ai_agent/agent.py#L112-L177) to define the execution path.
 2. **LlmAgent**: Defines individual agents with tailored instructions for specialized jobs:
-   - `planner_agent` in [agent.py](file:///c:/Users/YASWANTH/Documents/adk-workspace/social-sec/app/agent.py#L31-L41)
-   - `drafter_agent` in [agent.py](file:///c:/Users/YASWANTH/Documents/adk-workspace/social-sec/app/agent.py#L44-L52)
-   - `orchestrator_agent` in [agent.py](file:///c:/Users/YASWANTH/Documents/adk-workspace/social-sec/app/agent.py#L59-L72)
-3. **AgentTool**: Packages sub-agents (`planner_agent`, `drafter_agent`) as tools for the Orchestrator to delegate tasks to, defined in [agent.py](file:///c:/Users/YASWANTH/Documents/adk-workspace/social-sec/app/agent.py#L55-L56).
-4. **MCP Server (FastMCP)**: A background server in [mcp_server.py](file:///c:/Users/YASWANTH/Documents/adk-workspace/social-sec/app/mcp_server.py) providing `list_contacts`, `list_calendar_events`, and `add_calendar_event` to the agents via stdio transport.
-5. **Security Checkpoint**: The entry node `security_checkpoint` in [agent.py](file:///c:/Users/YASWANTH/Documents/adk-workspace/social-sec/app/agent.py#L77-L110) that scrubs PII, blocks prompt injections, enforces content size limits, and checks recipient blocklists.
-6. **Agents CLI & Scaffold**: Set up using `agents-cli scaffold create` and configured with pinned dependencies in [pyproject.toml](file:///c:/Users/YASWANTH/Documents/adk-workspace/social-sec/pyproject.toml).
+   - `planner_agent` in [agent.py](file:///c:/Users/YASWANTH/Documents/adk-workspace/event_coordinator_ai_agent/agent.py#L31-L41)
+   - `drafter_agent` in [agent.py](file:///c:/Users/YASWANTH/Documents/adk-workspace/event_coordinator_ai_agent/agent.py#L44-L52)
+   - `orchestrator_agent` in [agent.py](file:///c:/Users/YASWANTH/Documents/adk-workspace/event_coordinator_ai_agent/agent.py#L59-L72)
+3. **AgentTool**: Packages sub-agents (`planner_agent`, `drafter_agent`) as tools for the Orchestrator to delegate tasks to, defined in [agent.py](file:///c:/Users/YASWANTH/Documents/adk-workspace/event_coordinator_ai_agent/agent.py#L55-L56).
+4. **MCP Server (FastMCP)**: A background server in [mcp_server.py](file:///c:/Users/YASWANTH/Documents/adk-workspace/event_coordinator_ai_agent/mcp_server.py) providing `list_contacts`, `list_calendar_events`, and `add_calendar_event` to the agents via stdio transport.
+5. **Security Checkpoint**: The entry node `security_checkpoint` in [agent.py](file:///c:/Users/YASWANTH/Documents/adk-workspace/event_coordinator_ai_agent/agent.py#L77-L110) that scrubs PII, blocks prompt injections, enforces content size limits, and checks recipient blocklists.
+6. **Agents CLI & Scaffold**: Set up using `agents-cli scaffold create` and configured with pinned dependencies in [pyproject.toml](file:///c:/Users/YASWANTH/Documents/adk-workspace/pyproject.toml).
 
 ---
 
@@ -84,4 +84,4 @@ In `approval_node`, if a draft invitation is produced, the workflow yields a `Re
 
 ## Impact / Value Statement
 
-`social-sec` demonstrates how secure event coordination workflows can be fully automated while remaining completely secure and compliant. By connecting multi-agent systems with local context (MCP) and enforcing strict gateways (Security Checkpoints, HITL Approvals), it sets a blueprint for secure personal automation that respects user privacy and system integrity.
+`event-coordinator-ai-agent` demonstrates how secure event coordination workflows can be fully automated while remaining completely secure and compliant. By connecting multi-agent systems with local context (MCP) and enforcing strict gateways (Security Checkpoints, HITL Approvals), it sets a blueprint for secure personal automation that respects user privacy and system integrity.
